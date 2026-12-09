@@ -35,7 +35,7 @@ const Projects = ({projects}) => {
         whileInView={{x:0 , opacity: 1}}
         transition={{duration:0.8}}
     
-    className="flex flex-col items-center justify-center lg:flex-row gap-4 py-6">
+    className="flex items-stretch flex-col justify-center lg:flex-row gap-4 py-6">
         {
             projects.map((project, index) => {
                 return <div key={project.title} className="bg-background-two p-4 rounded-lg space-y-4 lg:w-[70%] group">

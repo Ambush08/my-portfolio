@@ -63,14 +63,14 @@ export const projects = [
         type: "Job App",
         title: "KaziFiti",
         description:"A full-stack job app with job listings, saved jobs, job categories, filter through jobs, job application, blogs and user authentication and authorization ",
-        tools:['React', 'Tailwind CSS', 'Node JS','MongoDB']
+        tools:['React', 'Tailwind CSS', 'Node JS','MongoDB', 'Typescript']
     },
     {
-        image: "img/music-app.png",
-        type: "Music App",
-        title: "Ambush.Beats",
-        description:"A responsive music app where you can stream your music and add them to favorites list stored in local storage.",
-        tools:['React', 'Tailwind CSS', 'CSS']
+        image: "img/project5.png",
+        type: "Admin Dashboard",
+        title: "KaziFiti",
+        description:"A fullstack job portal with user authentication, RBAC, user, employer and admin roles, job listings, job application, review job applications blogs and payments through mpesa.",
+        tools:['React', 'Tailwind CSS', 'Tanstack Query', 'Express', 'Typescript', 'Node js', 'PostgreSQL']
     },
     {
         image: "img/portfolio3.png",
