@@ -66,7 +66,7 @@ export const projects = [
         tools:['React', 'Tailwind CSS', 'Node JS','MongoDB', 'Typescript']
     },
     {
-        image: "img/project5.png",
+        image: "img/project6.png",
         type: "Admin Dashboard",
         title: "KaziFiti",
         description:"A fullstack job portal with user authentication, RBAC, user, employer and admin roles, job listings, job application, review job applications blogs and payments through mpesa.",
